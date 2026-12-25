@@ -1,0 +1,1 @@
+{"name":"creator-template-packs-demo","private":true,"version":"1.0.0","description":"Live browser demo of Creator Template Packs: editable animated creator cards, hooks, charts and timelines.","scripts":{"start":"npx --yes serve .","dev":"npx --yes serve ."}}
